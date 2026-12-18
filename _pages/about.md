@@ -17,7 +17,7 @@ ap_section: home
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<nav class="ap-contents" aria-label="On this page"><a href="#news" target="_self">News</a><a href="#publications" target="_self">Papers</a><a href="#honors-and-awards" target="_self">Honors</a><a href="#educations" target="_self">Education</a><a href="#invited-talks" target="_self">Invited Talks</a></nav>
+<nav class="ap-contents" aria-label="On this page"><a href="#news" target="_self">News</a><a href="#publications" target="_self">Research</a><a href="#honors-and-awards" target="_self">Honors</a><a href="#educations" target="_self">Education</a><a href="#career" target="_self">Career</a><a href="#invited-talks" target="_self">Invited Talks</a></nav>
 <span class='anchor' id='about-me'></span>
 
 <h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">👨‍🏫 About Me</h1>
@@ -47,11 +47,10 @@ Currently, I serve as an **Associate Editor** for the *IEEE Transactions on Emer
 </div>
 {% include academic-news-preview.html %}
 
-<p>For more news, please click <a href="/news/" target="_self">here</a>.</p>
 
 <span class='anchor' id="publications"></span>
 
-<h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">📝 Publications</h1>
+<h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">📝 Research</h1>
 <div style="display: flex; align-items: flex-end; margin-top: 4px; margin-bottom: 20px;">
   <div style="width: 200px; height: 3px; background-color: #1A365D;"></div>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
@@ -234,7 +233,7 @@ TPAMI'22</span>
 [{{ site.data.academic_publications_by_id.J005.title }}]({{ site.data.academic_publications_by_id.J005.link }})<br>
 {{ site.data.academic_publications_by_id.J005.authors_markdown }}
 
-  ... ... For a full list of publications, you can click <a href="/zh-publications/" target="_self">here</a> or please visit [DBLP](https://dblp.org/pid/125/5587-6.html)  &#124; [Google Scholar](https://scholar.google.com/citations?user=EnqM5F4AAAAJ&hl) ... ...
+[DBLP](https://dblp.org/pid/125/5587-6.html)  &#124; [Google Scholar](https://scholar.google.com/citations?user=EnqM5F4AAAAJ&hl)
 
 <span class='anchor' id="honors-and-awards"></span>
 
@@ -262,7 +261,7 @@ TPAMI'22</span>
 
 <span class='anchor' id="educations"></span>
 
-<h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">👨‍🎓 Educations</h1>
+<h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">👨‍🎓 Education</h1>
 <div style="display: flex; align-items: flex-end; margin-top: 4px; margin-bottom: 20px;">
   <div style="width: 200px; height: 3px; background-color: #1A365D;"></div>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
@@ -272,6 +271,22 @@ TPAMI'22</span>
 - *{{ site.data.academic_profile.education["edu-2"].start | replace: "-", "/" }} - {{ site.data.academic_profile.education["edu-2"].end | replace: "-", "/" }}*: M.Sc. in Computer Science, Hong Kong Baptist University
 - *{{ site.data.academic_profile.education["edu-3"].start | replace: "-", "/" }} - {{ site.data.academic_profile.education["edu-3"].end | replace: "-", "/" }}*: B.Eng. in Biomedical Engineering, South China University of Technology
 - *{{ site.data.academic_profile.education["edu-4"].start | replace: "-", "/" }} - {{ site.data.academic_profile.education["edu-4"].end | replace: "-", "/" }}*: Science Class, Shenzhen Hongling High School
+
+<span class='anchor' id="career"></span>
+
+<h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">💻 Career</h1>
+<div style="display: flex; align-items: flex-end; margin-top: 4px; margin-bottom: 20px;">
+  <div style="width: 200px; height: 3px; background-color: #1A365D;"></div>
+  <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
+</div>
+- *Current*: Professor, School of Future Technology, South China University of Technology
+- *{{ site.data.academic_profile.employment["job-1"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-1"].end | replace: "-", "/" }}*: Distinguished Professor, School of Computer Science and Technology, Guangdong University of Technology
+- *{{ site.data.academic_profile.employment["job-2"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-2"].end | replace: "-", "/" }}*: Visiting Scholar, Department of Computer Science, Hong Kong Baptist University
+- *{{ site.data.academic_profile.employment["job-3"].detailed[1].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-3"].detailed[1].end | replace: "-", "/" }}*: Associate Professor, School of Computer Science and Technology, Guangdong University of Technology
+- *{{ site.data.academic_profile.employment["job-3"].detailed[0].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-3"].detailed[0].end | replace: "-", "/" }}*: Specially Appointed Associate Professor, School of Computer Science and Technology, Guangdong University of Technology
+- *{{ site.data.academic_profile.employment["job-4"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-4"].end | replace: "-", "/" }}*: Lecturer, School of Computer Science and Technology, Guangdong University of Technology
+- *{{ site.data.academic_profile.employment["job-5"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-5"].end | replace: "-", "/" }}*: Postdoctoral Fellow, Department of Computer Science, Hong Kong Baptist University
+- *{{ site.data.academic_profile.employment["job-6"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-6"].end | replace: "-", "/" }}*: Senior Research Assistant, Department of Computer Science, Hong Kong Baptist University
 
 <span class='anchor' id="invited-talks"></span>
 

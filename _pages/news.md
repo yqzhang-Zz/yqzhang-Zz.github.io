@@ -5,7 +5,7 @@ ap_seo_title: Yiqun Zhang — News Archive
 author_profile: true
 ap_lang: en
 ap_section: news
-ap_switch: /zh-news/
+ap_switch: false
 ap_full_english: true
 ---
 

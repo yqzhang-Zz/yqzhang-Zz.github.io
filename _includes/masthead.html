@@ -10,7 +10,7 @@
       {% endfor %}
       </div>
       {% if page.ap_switch %}{% assign switch_url = page.ap_switch %}{% else %}{% assign switch_url = nav.language_switch %}{% endif %}
-      {% if switch_url %}
+      {% if switch_url and section == 'home' %}
       <a class="ap-language" href="{{ switch_url }}" target="_self" aria-label="{% if lang == 'zh' %}Switch to English{% else %}切换到中文{% endif %}"><svg class="ap-globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span lang="en"{% if lang == 'en' %} class="is-current"{% endif %}>EN</span><span class="ap-slash" aria-hidden="true"> / </span><span lang="zh"{% if lang == 'zh' %} class="is-current"{% endif %}>中</span></a>
       {% endif %}
     </nav>

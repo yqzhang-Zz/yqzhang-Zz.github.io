@@ -6,12 +6,3 @@ links:
 - key: home
   title: Home
   url: /
-- key: news
-  title: News
-  url: /news/
-- key: publications
-  title: Publications
-  url: /zh-publications/
-- key: students
-  title: Students
-  url: /zh-OMG/
