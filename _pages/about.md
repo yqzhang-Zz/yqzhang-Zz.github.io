@@ -279,7 +279,7 @@ TPAMI'22</span>
   <div style="width: 200px; height: 3px; background-color: #1A365D;"></div>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
-- *Current*: Professor, School of Future Technology, South China University of Technology
+- *2026/01 - Current*: Professor, School of Future Technology, South China University of Technology
 - *{{ site.data.academic_profile.employment["job-1"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-1"].end | replace: "-", "/" }}*: Professor, School of Computer Science and Technology, Guangdong University of Technology
 - *{{ site.data.academic_profile.employment["job-2"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-2"].end | replace: "-", "/" }}*: Visiting Scholar, Department of Computer Science, Hong Kong Baptist University
 - *{{ site.data.academic_profile.employment["job-3"].start | replace: "-", "/" }} – {{ site.data.academic_profile.employment["job-3"].end | replace: "-", "/" }}*: Associate Professor, School of Computer Science and Technology, Guangdong University of Technology
