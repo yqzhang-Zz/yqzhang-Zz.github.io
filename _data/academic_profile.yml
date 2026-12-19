@@ -57,13 +57,7 @@ employment:
     ongoing: false
     institution: 广东工业大学
     position: 副教授
-    detailed:
-    - position: 特聘副教授
-      start: 2022-09
-      end: 2023-12
-    - position: 副教授
-      start: 2023-12
-      end: 2026-01
+    detailed: []
   job-4:
     start: 2020-10
     end: 2022-09
