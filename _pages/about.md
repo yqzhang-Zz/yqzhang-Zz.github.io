@@ -295,6 +295,7 @@ TPAMI'22</span>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
+- *2026/06*: AI-Empowered Innovation and Entrepreneurship: Transformation and Workflow Design, Hong Kong Huashang Science & Education Group
 - *2026/05*: Reshaping Higher Education and Innovation in the Era of Large Language Models, Hong Kong Huashang Science & Education Group
 - *2025/12*: Clustering Analysis of Complex Distributed Data under Dynamic Environments, Shanxi University (SXU)
 - *2024/12*: Clustering Complex Data Under Dynamic Environments, Northeastern University (NEU) / State Key Laboratory of Synthetical Automation for Process Industries
