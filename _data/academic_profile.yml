@@ -36,6 +36,7 @@ employment:
     ongoing: true
     institution: 华南理工大学
     position: 先上岗教授
+    position_en: Associate Professor
     detailed: []
   job-1:
     start: 2026-01
@@ -90,7 +91,7 @@ metrics:
 author:
   name: Yiqun Zhang<br>(张逸群)
   avatar: /images/yqzhang.jpg
-  bio: IEEE Senior Member<br>Professor<br>Ph.D. Supervisor<br>School of Future Technology<br>South China University of Technology
+  bio: IEEE Senior Member<br>Associate Professor<br>Ph.D. Supervisor<br>School of Future Technology<br>South China University of Technology
   location: Guangzhou, China
   email: yqzhangzyq@gmail.com
   googlescholar: https://scholar.google.com/citations?user=EnqM5F4AAAAJ&hl
