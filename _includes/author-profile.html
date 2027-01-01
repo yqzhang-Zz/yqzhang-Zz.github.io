@@ -21,7 +21,11 @@
 
   <div class="author__content">
     <h3 class="author__name">{% if page.ap_full_english %}{{ site.data.academic_profile.identity.name_en }}{% else %}{{ author.name }}{% endif %}</h3>
-    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if author.bio %}
+  <p class="author__bio">
+    {{ author.bio | replace: '[position_en]', site.data.academic_profile.employment["job-0"].position_en }}
+  </p>
+{% endif %}
   </div>
 
   <div class="author__urls-wrapper">
