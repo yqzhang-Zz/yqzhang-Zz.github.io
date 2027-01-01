@@ -36,7 +36,7 @@ employment:
     ongoing: true
     institution: 华南理工大学
     position: 先上岗教授
-    position_en: Associate Professor
+    position_en: Professor
     detailed: []
   job-1:
     start: 2026-01
@@ -44,6 +44,7 @@ employment:
     ongoing: false
     institution: 广东工业大学
     position: 特聘教授
+    position_en: Professor
     detailed: []
   job-2:
     start: 2024-12
