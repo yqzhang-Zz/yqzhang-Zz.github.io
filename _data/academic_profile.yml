@@ -4,7 +4,10 @@ identity:
   name_en: Yiqun Zhang
   institution_zh: 华南理工大学
   unit_zh: 未来技术学院
-  public_email: yqzhangzyq@gmail.com; zhangyiqun@scut.edu.cn
+  institution_en: South China University of Technology
+  unit_en: School of Future Technology
+  scut_email: zhangyiqun@scut.edu.cn
+  public_email: yqzhangzyq@gmail.com
   orcid: 0000-0002-0328-987X
   google_scholar_id: EnqM5F4AAAAJ
   dblp_id: 125/5587-6
@@ -37,6 +40,7 @@ employment:
     institution: 华南理工大学
     position: 先上岗教授
     position_en: Professor
+    supervisor_en: Ph.D. Supervisor
     detailed: []
   job-1:
     start: 2026-01
@@ -92,9 +96,9 @@ metrics:
 author:
   name: Yiqun Zhang<br>(张逸群)
   avatar: /images/yqzhang.jpg
-  bio: IEEE Senior Member<br>[position_en]<br>Ph.D. Supervisor<br>School of Future Technology<br>South China University of Technology
-  location: Guangzhou, China
-  email: yqzhangzyq@gmail.com
+  membership: IEEE Senior Member
+  location: GZIC, Guangzhou, China
+  map_url: "https://www.google.com/maps/search/?api=1&query=South%20China%20University%20of%20Technology%20Guangzhou%20International%20Campus%2C%20777%20Xingye%20Avenue%20East%2C%20Panyu%2C%20Guangzhou%2C%20China"
   googlescholar: https://scholar.google.com/citations?user=EnqM5F4AAAAJ&hl
   dblp: https://dblp.org/pid/125/5587-6.html
   orcid: https://orcid.org/0000-0002-0328-987X

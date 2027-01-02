@@ -26,16 +26,22 @@ ap_section: home
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
-I am a {{ site.data.academic_profile.employment["job-0"].position_en }} in the School of Future Technology at [South China University of Technology (SCUT)](https://www.scut.edu.cn/new/). I received my B.Eng. degree from SCUT in 2013, followed by M.Sc. and Ph.D. degrees from [Hong Kong Baptist University (HKBU)](https://www.hkbu.edu.hk/en.html) in 2014 and 2019, respectively, supervised by [Yiu-ming Cheung (张晓明)](https://www.comp.hkbu.edu.hk/~ymc/) (IEEE/AAAS/IAPR Fellow, Changjiang Chair Professor, Chair Professor in Artificial Intelligence@HKBU). After a postdoctoral fellowship at HKBU, I joined [Guangdong University of Technology (GDUT)](https://www.gdut.edu.cn/) in 2020. I was promoted to Associate Professor in 2022 and Professor in 2026, and also served as Associate Head of the Department of Computer Science and Technology at GDUT.
+{% assign profile = site.data.academic_profile %}
+{% assign current = profile.employment["job-0"] %}
 
-My research focuses on **Machine Learning** (ML) and **Data Science**. Specifically, I collaborate closely with [Yang Lu (卢杨)](https://jasonyanglu.github.io/) and [Mengke Li (李梦柯)](https://keke921.github.io/) on research topics including: **ML on Heterogeneous Data**, **Unsupervised Federated Learning**, **Non-stationary Data Analysis**. My research interests also inclue Large Language Models (LLMs) and AI for Science (AI4S). I have published {{ site.data.academic_profile.metrics.publications_total.en_phrase }} in journals and conferences, including those in **TPAMI, TCYB, TNNLS, SIGMOD, SIGKDD, NeurIPS, ICML, and AAAI**, to name a few. My publications include **two ESI Highly Cited Papers** and **one ESI Hot Paper**.
+I am a **{{ current.position_en }} and {{ current.supervisor_en }}** in the {{ profile.identity.unit_en }} at [{{ profile.identity.institution_en }} (SCUT)](https://www.scut.edu.cn/new/) and a member of the [Biomedical Informatics Lab](https://www2.scut.edu.cn/bioinformatics/main.htm) led by [Prof. Hongmin Cai](https://www2.scut.edu.cn/ft/2023/1201/c45109a527919/page.htm). I received my B.Eng. from SCUT in 2013 and my M.Sc. and Ph.D. from [Hong Kong Baptist University (HKBU)](https://www.hkbu.edu.hk/en.html) in 2014 and 2019, respectively, under the supervision of [Prof. Yiu-ming Cheung](https://www.comp.hkbu.edu.hk/~ymc/).
+
+My research focuses on **Machine Learning** and **Data Science**. I collaborate closely with [Yang Lu](https://jasonyanglu.github.io/) at Xiamen University and [Mengke Li](https://keke921.github.io/) at Shenzhen University. My research interests include **Machine Learning on Heterogeneous Data**, **Weakly Supervised and Unsupervised Federated Learning**, **Non-stationary Data Analysis**, and **Large Language Models and AI for Science**.
+
+I have published {{ profile.metrics.publications_total.en_phrase }} in journals and conferences including **TPAMI, TNNLS, TCYB, SIGMOD, SIGKDD, ICLR, ICML, NeurIPS, and CVPR**, with **two ESI Highly Cited Papers and one ESI Hot Paper**. I have led two projects funded by the National Natural Science Foundation of China (NSFC) and five provincial or ministerial projects. I was named a Guangdong Young Pearl River Scholar in 2025 and was selected for Shenzhen’s High-Level Talent Program (Category C, 2016–2021).
+
+I currently serve as an **Associate Editor** of *IEEE Transactions on Emerging Topics in Computational Intelligence* (TETCI). My honors include the Second Prize of the Guangdong Provincial Science and Technology Progress Award, several Best Paper Awards, the IEEE TETCI Outstanding Associate Editor Performance Award, and the MOE-Huawei “Intelligent Base” Pioneer Teacher Award.
 
 <!--
 <a href='https://scholar.google.com/citations?user=EnqM5F4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 <a href='https://scholar.google.com/citations?user=EnqM5F4AAAAJ' target='_blank'><img src="https://img.shields.io/badge/citations-805-9cf?logo=Google%20Scholar&labelColor=f6f6f6&style=flat"></a>
 -->
 
-Currently, I serve as an **Associate Editor** for the *IEEE Transactions on Emerging Topics in Computational Intelligence* (TETCI). My academic and teaching contributions have been recognized with the Second Prize of the Guangdong Provincial Science and Technology Progress Award (2023), several Best Paper Awards (ISMIS’18, DOCS’24, 2020 IEEE CIS), and the MOE-Huawei "Intelligent Base" Pioneer Teacher Award.
 
 
 <span class='anchor' id="news"></span>
